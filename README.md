@@ -27,11 +27,3 @@ entorno diario: **macos** y **cachyos** (niri).
 
 - **[ipod-nano-loader](https://github.com/AXLAAF/ipod-nano-loader)** — `python` · `c` · `libgpod`  
   herramientas en linux para sincronizar audio y reparar la base de datos de un ipod nano 6g.
-
-### stack
-
-| área | tecnologías |
-| :--- | :--- |
-| **lenguajes** | `java` · `python` · `typescript` · `javascript` · `c` · `c++` · `sql` · `bash` |
-| **web** | `react` · `next.js` · `node.js` · `html` · `css` |
-| **sistemas e ia** | `git` · `docker` · `sqlite` · `linux` · `ollama` · `llm apis` |
