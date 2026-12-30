@@ -1,21 +1,26 @@
-# Axel Adolfo Morales Caro
+<h1>i'm axel morales</h1>
 
-Software Engineering student at Universidad Autónoma de Yucatán (UADY) in Mérida, Mexico. Focused on software and application development, Linux systems, and practical AI tooling.
+building software that actually works and understanding how it runs under the hood.
 
-- LinkedIn: [linkedin.com/in/axel-morales-caro-b672b428b](https://www.linkedin.com/in/axel-morales-caro-b672b428b)
-- Email: `axelmoralescaro@gmail.com`
+stack: java · python · typescript · c++ · next.js · sqlite · docker · linux · ai agents
 
-## Featured Projects
+[github](https://github.com/AXLAAF) &nbsp; [email](mailto:axelmoralescaro@gmail.com) &nbsp; [linkedin](https://www.linkedin.com/in/axel-morales-caro-b672b428b)
 
-| Project | Stack | Description |
-| :--- | :--- | :--- |
-| [HAZE](https://github.com/AXLAAF/V2-Hackathon) | Python, LLM APIs | Multi-agent adversarial debate protocol for automated code security auditing using lightweight non-frontier models (Global South AI Safety Hackathon — Apart Research). |
-| [Margin Zero](https://github.com/AXLAAF/Game-nasa) | Godot, GDScript | Space mission design and simulation game prototype developed for the NASA International Space Apps Challenge (Regional Top 10). |
-| [Kanan IA](https://github.com/AXLAAF/Inovacion-social) | JavaScript, Web, AI | Anti-scam AI assistant and training simulator for older adults presented at the 3rd Social Innovation Lab of Mérida. |
-| [iPod Nano Loader](https://github.com/AXLAAF/ipod-nano-loader) | Python, C, libgpod | Linux tooling for syncing, converting (AAC 256k), and repairing Apple iPod Nano 6G databases (`iTunesDB` / `iTunesCDB`). |
+<br>
 
-## Technical Stack
+> currently working on: [haze](https://github.com/AXLAAF/V2-Hackathon) — multi-agent adversarial debate protocol for automated code security auditing
 
-- **Languages:** Java, Python, TypeScript, JavaScript, C, C++, SQL, Bash
-- **Frameworks & Libraries:** React, Next.js, Node.js, Godot, HTML, CSS
-- **Tools & Systems:** Git, GitHub, Docker, SQLite, Linux, macOS, Ollama
+i'm a software engineering student at uady in mérida, mexico. i spend most of my time building practical apps, cli/tui tooling, and multi-agent workflows — turning ideas into working systems instead of leaving them on paper.
+
+i learn fastest by shipping in hackathons and breaking my own setups. at the global south ai safety hackathon (apart research), my team built [haze](https://github.com/AXLAAF/V2-Hackathon) to cut false positives in llm code audits using lightweight non-frontier models. we also reached regional top 10 at the nasa international space apps challenge with [margin zero](https://github.com/AXLAAF/Game-nasa).
+
+outside hackathons, i work on visual web tools, local linux utilities like [ipod-nano-loader](https://github.com/AXLAAF/ipod-nano-loader), and civic ai proposals like [kanan ia](https://github.com/AXLAAF/Inovacion-social).
+
+i run macos and cachyos (niri wayland).
+
+**selected work**
+
+- [haze](https://github.com/AXLAAF/V2-Hackathon) — adversarial multi-agent debate (2v2 + isolated judge) for code security auditing
+- [margin zero](https://github.com/AXLAAF/Game-nasa) — space mission design game in godot (nasa space apps regional top 10)
+- [kanan ia](https://github.com/AXLAAF/Inovacion-social) — anti-scam ai assistant & simulator for older adults (mérida social innovation lab)
+- [ipod-nano-loader](https://github.com/AXLAAF/ipod-nano-loader) — linux sync & database repair toolkit for ipod nano 6g (`libgpod` + aac 256k)
