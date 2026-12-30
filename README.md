@@ -1,29 +1,27 @@
 <h1>axel morales</h1>
 
-<sub>software · sistemas linux · flujos con agentes de ia</sub>
-
 [github](https://github.com/AXLAAF) &nbsp;·&nbsp; [linkedin](https://www.linkedin.com/in/axel-morales-caro-b672b428b) &nbsp;·&nbsp; [email](mailto:axelmoralescaro@gmail.com)
 
 ---
 
-> **ahora:** armando herramientas personales, flujos con agentes de ia y manteniendo [ipod-nano-loader](https://github.com/AXLAAF/ipod-nano-loader)
+> **now:** building personal tools, ai agent workflows, and maintaining [ipod-nano-loader](https://github.com/AXLAAF/ipod-nano-loader)
 
-estudiante de ingeniería de software en la **uady** (mérida, méxico). trabajo con aplicaciones web, utilidades de terminal y flujos con modelos de lenguaje para pasar de una idea a un prototipo o herramienta que uso a diario.
+software engineering student at **uady** in mérida, mexico. i build web apps, terminal utilities, and llm workflows to turn ideas into prototypes and tools i actually use.
 
-en hackathons y proyectos cortos aprendo más rápido. en el *global south ai safety hackathon* (apart research) hicimos [haze](https://github.com/AXLAAF/V2-Hackathon), una demo de debate multiagente para auditar código con modelos ligeros. en el *nasa international space apps challenge* quedamos en el top 10 regional con [margin zero](https://github.com/AXLAAF/Game-nasa).
+i learn fastest in hackathons and short builds. at the *global south ai safety hackathon* (apart research), our team built [haze](https://github.com/AXLAAF/V2-Hackathon), a demo of multi-agent debate for code auditing using lightweight models. at the *nasa international space apps challenge*, we reached regional top 10 with [margin zero](https://github.com/AXLAAF/Game-nasa).
 
-entorno diario: **macos** y **cachyos** (niri).
+daily drivers: **macos** and **cachyos** (niri).
 
-### proyectos
+### projects
 
 - **[haze](https://github.com/AXLAAF/V2-Hackathon)** — `python` · `llm apis`  
-  demo de debate adversarial multiagente para auditoría de código (apart research hackathon).
+  adversarial multi-agent debate demo for code security auditing (apart research hackathon).
 
 - **[margin zero](https://github.com/AXLAAF/Game-nasa)** — `godot` · `gdscript`  
-  prototipo de juego de misiones espaciales (nasa space apps, top 10 regional).
+  space mission simulation game prototype (nasa space apps, regional top 10).
 
 - **[kanan ia](https://github.com/AXLAAF/Inovacion-social)** — `javascript` · `web`  
-  asistente y simulador contra estafas digitales para adultos mayores (laboratorio de innovación social mérida).
+  anti-scam ai assistant and simulator for older adults (mérida social innovation lab).
 
 - **[ipod-nano-loader](https://github.com/AXLAAF/ipod-nano-loader)** — `python` · `c` · `libgpod`  
-  herramientas en linux para sincronizar audio y reparar la base de datos de un ipod nano 6g.
+  linux tooling to sync audio and repair the database on an ipod nano 6g.
