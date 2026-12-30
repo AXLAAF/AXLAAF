@@ -1,26 +1,37 @@
-<h1>soy axel morales</h1>
+<h1>axel morales</h1>
 
-construyo software que funcione y me gusta entender cómo corre por dentro.
+<sub>software · sistemas linux · flujos con agentes de ia</sub>
 
-stack: java · python · typescript · c++ · next.js · sqlite · docker · linux · agentes de ia
+[github](https://github.com/AXLAAF) &nbsp;·&nbsp; [linkedin](https://www.linkedin.com/in/axel-morales-caro-b672b428b) &nbsp;·&nbsp; [email](mailto:axelmoralescaro@gmail.com)
 
-[github](https://github.com/AXLAAF) &nbsp; [email](mailto:axelmoralescaro@gmail.com) &nbsp; [linkedin](https://www.linkedin.com/in/axel-morales-caro-b672b428b)
+---
 
-<br>
+> **ahora:** armando herramientas personales, flujos con agentes de ia y manteniendo [ipod-nano-loader](https://github.com/AXLAAF/ipod-nano-loader)
 
-> actualmente: construyendo herramientas personales y flujos con agentes de ia
+estudiante de ingeniería de software en la **uady** (mérida, méxico). trabajo con aplicaciones web, utilidades de terminal y flujos con modelos de lenguaje para pasar de una idea a un prototipo o herramienta que uso a diario.
 
-soy estudiante de ingeniería de software en la uady, en mérida. paso buena parte de mi tiempo armando aplicaciones prácticas, utilidades de terminal y pruebas con modelos de lenguaje para convertir ideas en cosas reales.
+en hackathons y proyectos cortos aprendo más rápido. en el *global south ai safety hackathon* (apart research) hicimos [haze](https://github.com/AXLAAF/V2-Hackathon), una demo de debate multiagente para auditar código con modelos ligeros. en el *nasa international space apps challenge* quedamos en el top 10 regional con [margin zero](https://github.com/AXLAAF/Game-nasa).
 
-aprendo más rápido construyendo en hackathons y probando cosas desde cero. en el global south ai safety hackathon (apart research) hicimos [haze](https://github.com/AXLAAF/V2-Hackathon), una demo de debate multiagente para revisar vulnerabilidades en código con modelos ligeros. también quedamos en el top 10 regional del nasa international space apps challenge con [margin zero](https://github.com/AXLAAF/Game-nasa).
+entorno diario: **macos** y **cachyos** (niri).
 
-aparte de hackathons, armo herramientas personales en linux como [ipod-nano-loader](https://github.com/AXLAAF/ipod-nano-loader) y proyectos locales como [kanan ia](https://github.com/AXLAAF/Inovacion-social).
+### proyectos
 
-uso macos y cachyos (niri).
+- **[haze](https://github.com/AXLAAF/V2-Hackathon)** — `python` · `llm apis`  
+  demo de debate adversarial multiagente para auditoría de código (apart research hackathon).
 
-**proyectos**
+- **[margin zero](https://github.com/AXLAAF/Game-nasa)** — `godot` · `gdscript`  
+  prototipo de juego de misiones espaciales (nasa space apps, top 10 regional).
 
-- [haze](https://github.com/AXLAAF/V2-Hackathon) — demo de debate multiagente para auditoría de código (apart research hackathon)
-- [margin zero](https://github.com/AXLAAF/Game-nasa) — prototipo de juego de misiones espaciales en godot (nasa space apps, top 10 regional)
-- [kanan ia](https://github.com/AXLAAF/Inovacion-social) — asistente y simulador contra estafas digitales para adultos mayores (laboratorio de innovación social mérida)
-- [ipod-nano-loader](https://github.com/AXLAAF/ipod-nano-loader) — herramientas en linux para sincronizar y reparar un ipod nano 6g
+- **[kanan ia](https://github.com/AXLAAF/Inovacion-social)** — `javascript` · `web`  
+  asistente y simulador contra estafas digitales para adultos mayores (laboratorio de innovación social mérida).
+
+- **[ipod-nano-loader](https://github.com/AXLAAF/ipod-nano-loader)** — `python` · `c` · `libgpod`  
+  herramientas en linux para sincronizar audio y reparar la base de datos de un ipod nano 6g.
+
+### stack
+
+| área | tecnologías |
+| :--- | :--- |
+| **lenguajes** | `java` · `python` · `typescript` · `javascript` · `c` · `c++` · `sql` · `bash` |
+| **web** | `react` · `next.js` · `node.js` · `html` · `css` |
+| **sistemas e ia** | `git` · `docker` · `sqlite` · `linux` · `ollama` · `llm apis` |
